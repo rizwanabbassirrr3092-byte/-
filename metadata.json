@@ -1,0 +1,6 @@
+{
+  "name": "(لاکھوں کی کمیٹی)",
+  "description": "مکمل اردو کمیٹی مینجمنٹ ایپلیکیشن — ممبرز، ماہانہ ادائیگیاں، شیڈول، نماز کے اوقات، موسم اور کاروباری معلومات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

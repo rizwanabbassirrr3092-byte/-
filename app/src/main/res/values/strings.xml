@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">(لاکھوں کی کمیٹی)</string>
+    <string name="greeting_salam">السلام علیکم ورحمۃ اللہ وبرکاتہ</string>
+    <string name="notification_channel_name">کمیٹی یاد دہانیاں</string>
+    <string name="notification_channel_desc">ماہانہ ادائیگی (5 تاریخ) اور کمیٹی وصولی (10 تاریخ) کی یاد دہانی</string>
+</resources>
